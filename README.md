@@ -1,4 +1,4 @@
-# 🏆 HR Performance Appraisal System
+#  HR Performance Appraisal System
 
 > Enterprise web application for managing employee performance evaluations, KPI assessments, competency reviews, and appraisal workflows.
 
@@ -9,7 +9,7 @@
 
 ---
 
-# 📖 Overview
+#  Overview
 
 The HR Performance Appraisal System is an enterprise web application designed to digitize and simplify the employee performance evaluation process.
 
@@ -17,7 +17,7 @@ The system enables HR departments, managers, and executives to manage employees,
 
 ---
 
-# 🎯 Business Problem
+#  Business Problem
 
 Many organizations still rely on spreadsheets and manual processes for annual employee evaluations.
 
@@ -31,15 +31,30 @@ This often leads to:
 
 ---
 
-# 💡 Solution
+#  Solution
 
 This application provides a centralized performance management platform where HR administrators, managers, and executives can collaborate through a structured appraisal workflow.
 
 The system digitizes employee evaluations, KPI management, competency assessments, and form assignments, reducing manual work and improving consistency.
 
 ---
+# Preview
 
-# ✨ Key Features
+<img width="645" height="380" alt="image" src="https://github.com/user-attachments/assets/11f5cfdd-ffa6-41a1-8a12-74f1cc0615ee" />
+<img width="1283" height="2114" alt="image" src="https://github.com/user-attachments/assets/8193c6cc-1fe9-4c8d-8b1e-859325fa7c73" />
+<img width="1284" height="2269" alt="image" src="https://github.com/user-attachments/assets/65676b0f-67f2-4034-9755-c37c1d21647a" />
+
+<img width="1226" height="2297" alt="image" src="https://github.com/user-attachments/assets/95283382-2eea-41d2-ac64-00877c27485f" />
+<img width="1263" height="2069" alt="image" src="https://github.com/user-attachments/assets/a2062d93-ea66-4342-9ec9-a35aecece10d" />
+<img width="1283" height="2102" alt="image" src="https://github.com/user-attachments/assets/45acc711-cd8c-4896-b321-545ef61ee9be" />
+<img width="1284" height="2505" alt="image" src="https://github.com/user-attachments/assets/c59c39f8-5c92-472d-a208-693d493a2de0" />
+<img width="1282" height="289" alt="image" src="https://github.com/user-attachments/assets/185aa715-9152-427b-bfd4-eca840f359b8" />
+<img width="1284" height="544" alt="image" src="https://github.com/user-attachments/assets/8f7daafa-c102-4071-9db7-d989f91178ac" />
+<img width="1284" height="482" alt="image" src="https://github.com/user-attachments/assets/853059bc-15d9-4a91-a498-2faddba50238" />
+
+___
+
+#  Key Features
 
 - Employee Management
 - User Authentication
@@ -59,7 +74,7 @@ The system digitizes employee evaluations, KPI management, competency assessment
 
 ---
 
-# 🛠 Technology Stack
+#  Technology Stack
 
 - ASP.NET MVC
 - C#
@@ -72,7 +87,7 @@ The system digitizes employee evaluations, KPI management, competency assessment
 
 ---
 
-# 🏗 System Architecture
+#  System Architecture
 
 ```text
 Users
@@ -96,7 +111,7 @@ SQL Database
 
 ---
 
-# 🗂 Main Modules
+#  Main Modules
 
 - Employee Management
 - Evaluation Management
@@ -112,7 +127,7 @@ SQL Database
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 ```
 Controllers/
@@ -125,7 +140,7 @@ Program.cs
 
 ---
 
-# 🚀 Future Improvements
+#  Future Improvements
 
 - Email Notifications
 - PDF Report Export
@@ -133,11 +148,11 @@ Program.cs
 - Azure Deployment
 - Docker Support
 - Power BI Integration
-- Mobile Responsive Dashboard
+
 
 ---
 
-# 📚 Lessons Learned
+#  Lessons Learned
 
 Through this project, I gained hands-on experience with:
 
@@ -153,7 +168,7 @@ Through this project, I gained hands-on experience with:
 
 # 👩‍💻 Author
 
-**Rana Mohammed**
+**Rana**
 
 Python Backend & Business Automation Engineer
 
